@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PORTOFOLIO PRAMA</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="CAROK-removebg-preview.png" alt="logo image">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About me</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contacts</a></li>
+            </ul>
+        </nav>
+        <a><button>Hire Me</button></a>
+    </header>
+    <section id="hero">
+        <div class="left-hero">
+            <img src="1-removebg-preview.png" alt="hero image">
+        </div>
+        <div class="right-hero">
+            <h1>Portofolio</h1>
+            <h2>Анак Агунг Прамана Виарди</h2>
+            <h5>whats up man • כולל את התפיסה לפיה החיים הם מאבק המעצב חוכמה אישית – כפי שבא לידי ביטוי בציטוטים מאת בריסטר שארמה ואוליק אייס – לצד תובנות על ייחודיותו של הפרט. את הציטוטים המלאים ניתן למצוא בחומר המקור.
+            • העתיד והתהליך: מדגיש כי העתיד נבנה באמצעות עבודה קשה, ומציין את חשיבות היזום של שינוי פנימי – בתוך האדם עצמו – בטרם ינסה לשנות את העולם. הטקסט המלא זמין ב...</h5>
+        </div>
+    </section>
+    <section id="about">
+        <div>
+            <h1>About Me</h1>
+            <p>Hi! I'm a 14-year-old student at Ora et Labora BSD who is passionate about coding, technology, and sports. I enjoy coding because it allows me to explore my creativity, solve problems, and turn my ideas into real projects, especially when it comes to web development. Besides coding, I love playing badminton and running because they help me stay active, improve my skills, and build discipline. I enjoy challenging myself, learning new things, and discovering different ways to improve my abilities. 
+                I believe that every experience is an opportunity to grow, whether I'm working on a coding project, practicing badminton, or pushing myself to run further. In the future, I hope to develop my programming skills, create interesting projects, and continue improving both academically and personally. I'm always excited to explore new opportunities, gain experience, and turn my interests into something meaningful.</p>
+            <ul>
+                <li><strong>School :</strong> SMPK ORA et LABORA BSD</li>
+                <li><strong>Hobbies :</strong> Badminton, Running, and Coding</li>
+                <li><strong>My Focus :</strong> Practice my badminton skill</li>
+            </ul>    
+        </div>
+        <div class="righ-about">
+            <div class="card">
+                <h3>Web Developemnt</h3>
+                <p>I use HTML & CSS to build a website</p>
+            </div>
+            <div class="card">
+                <h3>Design</h3>
+                <p>I use to build web using Figma & Canva</p>
+            </div>
+            <div class="card">
+                <h3>UI & UX</h3>
+                <p>I use HTML & CSS to build a website</p>
+            </div>
+        </div>
+    </section>
+
+    <!--Project Section-->
+    <section id="projects">
+        <h1>My Projects</h1>
+        <div class="cards">
+         <div class="card">
+                <img src="infografis rendang prama 9A.png" alt="project 1">
+                <h3>Project Bahasa indonesia</h3>
+            </div>
+        <div class="card">
+                <img src="Prama 9A Bioteknologi Konvensional.png" alt="project 2">
+                <h3>Project IPA</h3>
+            </div>
+        <div class="card">
+                <img src="Karhutla Prama 9A.png" alt="project 3">
+                <h3>Project PLH</h3>
+            </div>
+        <div class="card">
+                <img src="Fakta Menarik Tentang KFC.png" alt="project 4">
+                <h3>Project IPS</h3>
+            </div>
+        <div class="card">
+                <img src="Prama_9A.png" alt="project 5">
+                <h3>Project Literasi</h3>
+            </div>
+        <div class="card 6">
+                <img src="Urutan Khas Bali.png" alt="project 6">
+                <h3>Poster Bahasa Indonesia</h3>
+            </div>
+        </div>
+    </section>
+
+    
+<section class="contact" id="contact">
+  <div class="contact-info">
+    <h2>Lets Collab with me!</h2>
+    <p>Send me a message using the form, or reach me directly through one of the links below.</p>
+    <ul class="contact-list">
+      <li><a href="https://mail.google.com/mail/?view=cm&fs=1&to=24anak.wiardi@oel.sch.id">Gmail</a></li>
+      <li><a href="https://instagram.com/dossgp">instagram</a></li>
+      <li><a href=""https://wa.me/6282123328604">+6282123328604</a></li>
+    </ul>
+  </div>
+
+<form class="contact-form" id="waForm">
+  <h3>Send a message (via whatsapp)</h3>
+
+  <div class="field">
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name" required>
+  </div>
+  <div class="field">
+    <label for="message">Message</label>
+    <textarea id="message" name="message" rows="4" required></textarea>
+  </div>
+  <button type="submit" class="btn">Send message</button>
+</form>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <h3>Анак Агунг Прамана Виарди</h3>
+    <h5>&copy; 2026 Prama. Grade 9A, OeL BSD Junior High School.</h5>
+</footer>
+
+<script>
+  document.getElementById("waForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const name = document.getElementById("name").value;
+    const message = document.getElementById("message").value;
+
+    const nomorWA = "6282123328604";
+    const teksPesan = `Halo Prama! Ada pesan baru dari website:%0A%0A*Nama:* ${encodeURIComponent(name)}%0A*Pesan:* ${encodeURIComponent(message)}`;
+
+    window.open(`https://wa.me/${nomorWA}?text=${teksPesan}`, "_blank");
+  });
+</script>
+
+</body>
+</html>
